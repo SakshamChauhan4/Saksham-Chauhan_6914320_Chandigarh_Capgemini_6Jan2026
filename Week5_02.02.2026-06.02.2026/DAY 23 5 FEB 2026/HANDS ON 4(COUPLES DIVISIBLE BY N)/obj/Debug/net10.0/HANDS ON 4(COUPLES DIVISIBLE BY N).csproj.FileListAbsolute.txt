@@ -1,0 +1,14 @@
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\bin\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).exe
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\bin\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).deps.json
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\bin\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).runtimeconfig.json
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\bin\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\bin\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).pdb
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).GeneratedMSBuildEditorConfig.editorconfig
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).AssemblyInfoInputs.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).AssemblyInfo.cs
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).csproj.CoreCompileInputs.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\refint\HANDS ON 4(COUPLES DIVISIBLE BY N).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).pdb
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\HANDS ON 4(COUPLES DIVISIBLE BY N).genruntimeconfig.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 4(COUPLES DIVISIBLE BY N)\obj\Debug\net10.0\ref\HANDS ON 4(COUPLES DIVISIBLE BY N).dll

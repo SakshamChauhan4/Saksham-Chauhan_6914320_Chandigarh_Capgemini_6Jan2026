@@ -1,0 +1,14 @@
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.AssemblyInfoInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.AssemblyInfo.cs
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.csproj.CoreCompileInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/bin/Debug/net10.0/Average
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/bin/Debug/net10.0/Average.deps.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/bin/Debug/net10.0/Average.runtimeconfig.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/bin/Debug/net10.0/Average.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/bin/Debug/net10.0/Average.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/refint/Average.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/Average.genruntimeconfig.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day3_14Jan2026/HandsOn1(Avgby5)/Average/obj/Debug/net10.0/ref/Average.dll

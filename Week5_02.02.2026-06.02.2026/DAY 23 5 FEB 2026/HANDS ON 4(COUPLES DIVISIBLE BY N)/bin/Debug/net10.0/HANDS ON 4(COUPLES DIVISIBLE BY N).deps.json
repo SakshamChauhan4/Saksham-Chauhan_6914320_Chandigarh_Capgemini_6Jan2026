@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "HANDS ON 4(COUPLES DIVISIBLE BY N)/1.0.0": {
+        "runtime": {
+          "HANDS ON 4(COUPLES DIVISIBLE BY N).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HANDS ON 4(COUPLES DIVISIBLE BY N)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

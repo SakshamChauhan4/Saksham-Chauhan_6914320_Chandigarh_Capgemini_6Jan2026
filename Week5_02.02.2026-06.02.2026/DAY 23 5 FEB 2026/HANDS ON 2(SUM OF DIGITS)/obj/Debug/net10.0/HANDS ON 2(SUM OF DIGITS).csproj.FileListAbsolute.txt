@@ -1,0 +1,14 @@
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\bin\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).exe
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\bin\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).deps.json
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\bin\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).runtimeconfig.json
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\bin\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\bin\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).pdb
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).GeneratedMSBuildEditorConfig.editorconfig
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).AssemblyInfoInputs.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).AssemblyInfo.cs
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).csproj.CoreCompileInputs.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\refint\HANDS ON 2(SUM OF DIGITS).dll
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).pdb
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\HANDS ON 2(SUM OF DIGITS).genruntimeconfig.cache
+D:\Capgemini_cu_section3_.netwithazure_Kashish\WEEK 5[ 2 FEB 2026 - 7 FEB 2026]\DAY 23 5 FEB 2026\HANDS ON 2(SUM OF DIGITS)\obj\Debug\net10.0\ref\HANDS ON 2(SUM OF DIGITS).dll

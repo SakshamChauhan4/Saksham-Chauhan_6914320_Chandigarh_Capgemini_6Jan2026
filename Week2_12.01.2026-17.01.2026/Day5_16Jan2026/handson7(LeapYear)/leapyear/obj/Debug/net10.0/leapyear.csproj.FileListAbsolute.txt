@@ -1,0 +1,14 @@
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.AssemblyInfoInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.AssemblyInfo.cs
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.csproj.CoreCompileInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/bin/Debug/net10.0/leapyear
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/bin/Debug/net10.0/leapyear.deps.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/bin/Debug/net10.0/leapyear.runtimeconfig.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/bin/Debug/net10.0/leapyear.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/bin/Debug/net10.0/leapyear.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/refint/leapyear.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/leapyear.genruntimeconfig.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day5_16Jan2026/handson7(LeapYear)/leapyear/obj/Debug/net10.0/ref/leapyear.dll

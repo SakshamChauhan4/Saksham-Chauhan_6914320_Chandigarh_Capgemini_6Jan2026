@@ -1,0 +1,14 @@
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.AssemblyInfoInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.AssemblyInfo.cs
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.csproj.CoreCompileInputs.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/bin/Debug/net10.0/Salary
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/bin/Debug/net10.0/Salary.deps.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/bin/Debug/net10.0/Salary.runtimeconfig.json
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/bin/Debug/net10.0/Salary.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/bin/Debug/net10.0/Salary.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/refint/Salary.dll
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.pdb
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/Salary.genruntimeconfig.cache
+/Users/sakshamchauhan/Desktop/Capegemini_CU_Sec3_dotnetWithAzure_SakshamChauhan/Week2_12.01.2026-17.01.2026/Day4_15Jan2026/HandsOn7(Salary)/Salary/obj/Debug/net10.0/ref/Salary.dll

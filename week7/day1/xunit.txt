@@ -1,0 +1,258 @@
+Xunit test
+
+1. What is xUnit?
+• xUnit.net is a modern, opensource unit testing framework for .NET.
+• It was created by the original author of NUnit, designed to be more lightweight and idiomatic to C#.
+• It’s the default test framework when you create a test project with dotnet new xunit.
+2. Why Use xUnit?
+• Modern design: Built specifically for .NET Core and .NET 5/6/7+.
+• Convention over configuration: Less reliance on attributes, more natural C# coding style.
+• Parallel test execution: Runs tests in parallel by default, speeding up test suites.
+• Community adoption: Widely used in opensource and enterprise projects.
+• Integration: Works seamlessly with Visual Studio, JetBrains Rider, and CI/CD pipelines.
+3. Benefits of Using xUnit in C# Console Applications
+• Easy setup: dotnet new xunit gives you a readytouse test project. 
+• Readable tests: Uses [Fact] for single tests and [Theory] + [InlineData] for parameterized tests. 
+• Flexible lifecycle: Uses constructor injection for setup and IDisposable for teardown instead of heavy attributes. 
+• Lightweight assertions: Simple Assert.Equal, Assert.True, Assert.Throws keep tests clean.
+• Scalable: Parallel execution makes it efficient for larger projects.
+• Crossplatform: Works equally well on Windows, Linux, and macOS.
+ 
+1. Create the Console Application
+Open a terminal:
+dotnet new console -n CalculatorApp
+cd CalculatorApp
+This creates a console project.
+ 
+2. Implement the Calculator Class
+Add a new file Calculator.cs:
+public class Calculator
+{
+   public int Add(int a, int b) => a + b;
+   public int Subtract(int a, int b) => a - b;
+   public int Multiply(int a, int b) => a * b;
+   public double Divide(int a, int b)
+   {
+       if (b == 0) throw new DivideByZeroException("Cannot divide by zero");
+       return (double)a / b;
+   }
+}
+Update Program.cs to use it:
+class Program
+{
+   static void Main(string[] args)
+   {
+       var calc = new Calculator();
+       Console.WriteLine($"Add: {calc.Add(5, 3)}");
+       Console.WriteLine($"Subtract: {calc.Subtract(5, 3)}");
+       Console.WriteLine($"Multiply: {calc.Multiply(5, 3)}");
+       Console.WriteLine($"Divide: {calc.Divide(10, 2)}");
+   }
+}
+ 
+3. Add an xUnit Test Project
+From the solution root:
+dotnet new xunit -n CalculatorApp.Tests
+dotnet add CalculatorApp.Tests reference CalculatorApp
+This creates a test project and links it to your console app.
+ 
+4. Install xUnit Packages
+Inside the test project folder:
+dotnet add package xunit
+dotnet add package xunit.runner.visualstudio
+dotnet add package Microsoft.NET.Test.Sdk
+ 
+5. Write xUnit Tests (AAA Pattern)
+Create CalculatorTests.cs in the test project:
+using Xunit;
+ 
+public class CalculatorTests
+{
+   private readonly Calculator calc = new Calculator();
+ 
+   [Fact]
+   public void Add_TwoNumbers_ReturnsSum()
+   {
+       // Arrange
+       int a = 5, b = 3;
+ 
+       // Act
+       int result = calc.Add(a, b);
+ 
+       // Assert
+       Assert.Equal(8, result);
+   }
+ 
+   [Fact]
+   public void Subtract_TwoNumbers_ReturnsDifference()
+   {
+       // Arrange
+       int a = 10, b = 4;
+ 
+       // Act
+       int result = calc.Subtract(a, b);
+ 
+       // Assert
+       Assert.Equal(6, result);
+   }
+ 
+   [Fact]
+   public void Multiply_TwoNumbers_ReturnsProduct()
+   {
+       // Arrange
+       int a = 7, b = 6;
+ 
+       // Act
+       int result = calc.Multiply(a, b);
+ 
+       // Assert
+       Assert.Equal(42, result);
+   }
+ 
+   [Fact]
+   public void Divide_ByZero_ThrowsException()
+   {
+       // Arrange
+       int a = 10, b = 0;
+ 
+       // Act & Assert
+       Assert.Throws<DivideByZeroException>(() => calc.Divide(a, b));
+   }
+ 
+   [Theory] // Parameterized test
+   [InlineData(20, 4, 5)]
+   [InlineData(9, 3, 3)]
+   public void Divide_ValidNumbers_ReturnsQuotient(int a, int b, double expected)
+   {
+       // Act
+       double result = calc.Divide(a, b);
+ 
+       // Assert
+       Assert.Equal(expected, result);
+   }
+}
+ 
+6. Run the Tests
+From the solution root:
+dotnet test
+Expected output:
+Passed!  - Failed: 0, Passed: 5, Skipped: 0
+ 
+Key Points
+• Console App holds the Calculator logic.
+• xUnit Test Project is separate and references the console app.
+• AAA Pattern makes tests clear:
+o Arrange → set up inputs.
+o Act → call the method.
+o Assert → check the result.
+• [Fact] is for single tests, [Theory] + [InlineData] is for parameterized tests.
+8888888888888888888888888888888888888888888
+Case Study 1: Student Grade Calculator
+Problem
+We want to test a GradeCalculator class that assigns grades based on a student’s score.
+• Score ≥ 90 → Grade A
+• Score ≥ 75 → Grade B
+• Score ≥ 50 → Grade C
+• Score < 50 → Grade F
+Implementation
+public class GradeCalculator
+{
+   public string GetGrade(int score)
+   {
+       if (score >= 90) return "A";
+       if (score >= 75) return "B";
+       if (score >= 50) return "C";
+       return "F";
+   }
+}
+xUnit Tests
+using Xunit;
+ 
+public class GradeCalculatorTests
+{
+   private readonly GradeCalculator calc = new GradeCalculator();
+ 
+   [Theory]
+   [InlineData(95, "A")]
+   [InlineData(80, "B")]
+   [InlineData(65, "C")]
+   [InlineData(40, "F")]
+   public void GetGrade_ReturnsExpectedGrade(int score, string expected)
+   {
+       // Arrange done via InlineData
+ 
+       // Act
+       var grade = calc.GetGrade(score);
+ 
+       // Assert
+       Assert.Equal(expected, grade);
+   }
+}
+Explanation: 
+• [Theory] + [InlineData] allows multiple test cases in one method.
+• AAA pattern is clear: inputs arranged via InlineData, method executed, result asserted.
+• This ensures grading logic works for all ranges.
+ 
+Case Study 2: Shopping Cart Discount Service
+Problem
+We want to test a DiscountService that applies discounts based on cart total.
+• If total ≥ 100 → 10% discount
+• If total ≥ 50 → 5% discount
+• Otherwise → no discount
+Implementation
+public class DiscountService
+{
+   public decimal ApplyDiscount(decimal total)
+   {
+       if (total >= 100) return total * 0.90m;
+       if (total >= 50) return total * 0.95m;
+       return total;
+   }
+}
+xUnit Tests
+using Xunit;
+ 
+public class DiscountServiceTests
+{
+   private readonly DiscountService service = new DiscountService();
+ 
+   [Theory]
+   [InlineData(120, 108)] // 10% discount
+   [InlineData(60, 57)]   // 5% discount
+   [InlineData(30, 30)]   // no discount
+   public void ApplyDiscount_ReturnsExpectedTotal(decimal total, decimal expected)
+   {
+       // Arrange done via InlineData
+ 
+       // Act
+       var result = service.ApplyDiscount(total);
+ 
+       // Assert
+       Assert.Equal(expected, result);
+   }
+ 
+   [Fact]
+   public void ApplyDiscount_ZeroTotal_ReturnsZero()
+   {
+       // Arrange
+       decimal total = 0;
+ 
+       // Act
+       var result = service.ApplyDiscount(total);
+ 
+       // Assert
+       Assert.Equal(0, result);
+   }
+}
+Explanation:
+• [Theory] tests multiple scenarios with different totals.
+• [Fact] tests a single edge case (zero total).
+• AAA pattern ensures clarity: inputs arranged, method executed, result asserted.
+ 
+Key Takeaways
+• Case Study 1 shows how to test conditional logic (grading system).
+• Case Study 2 shows how to test business rules (discounts).
+• xUnit uses [Fact] for single tests and [Theory] + [InlineData] for parameterized tests.
+• AAA pattern makes tests easy to read and maintain.
+ 
+ 

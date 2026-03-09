@@ -1,0 +1,590 @@
+Nunit testing
+
+ 
+1. What is NUnit?
+• NUnit is a popular opensource unit testing framework for .NET.
+• It helps you write automated tests to verify your code works correctly.
+• It integrates with Visual Studio and the dotnet test command.
+1. Meaning of AAA
+• Arrange → Set up the objects, inputs, and environment needed for the test.
+• Act → Execute the method or functionality you want to test.
+• Assert → Verify that the result matches the expected outcome.
+2. Why Use AAA?
+• Provides a clear structure for tests.
+• Makes tests easier to understand (you can instantly see what’s being tested).
+• Encourages separation of concerns (setup, execution, verification).
+• Helps avoid messy or ambiguous test code.
+ 
+ 
+2. Installation and Setup
+1. Create a new solution:
+2. dotnet new console -n MyApp
+3. dotnet new nunit -n MyApp.Tests
+4. dotnet add MyApp.Tests reference MyApp
+5. Add packages:
+6. dotnet add MyApp.Tests package NUnit
+7. dotnet add MyApp.Tests package NUnit3TestAdapter
+8. dotnet add MyApp.Tests package Microsoft.NET.Test.Sdk
+ 
+3. Basic Structure of a Test
+• Tests live in a separate project (MyApp.Tests).
+• Each test class is decorated with [TestFixture].
+• Each test method is decorated with [Test].
+Example:
+using NUnit.Framework;
+ 
+[TestFixture]
+public class CalculatorTests
+{
+   [Test]
+   public void Add_TwoNumbers_ReturnsSum()
+   {
+       var calc = new Calculator();
+       int result = calc.Add(2, 3);
+       Assert.AreEqual(5, result);
+   }
+}
+ 
+4. Assertions
+• Assertions check expected vs actual results.
+• Common ones:
+o Assert.AreEqual(expected, actual)
+o Assert.IsTrue(condition)
+o Assert.IsNull(object)
+o Assert.Throws<ExceptionType>(() => code)
+Example:
+[Test]
+public void Divide_ByZero_ThrowsException()
+{
+   var calc = new Calculator();
+   Assert.Throws<DivideByZeroException>(() => calc.Divide(10, 0));
+}
+ 
+5. Test Lifecycle Hooks
+• NUnit provides attributes to run setup/cleanup code:
+o [SetUp] → runs before each test.
+o [TearDown] → runs after each test.
+o [OneTimeSetUp] → runs once before all tests.
+o [OneTimeTearDown] → runs once after all tests.
+Example:
+[TestFixture]
+public class CalculatorTests
+{
+   private Calculator calc;
+ 
+   [SetUp]
+   public void Init()
+   {
+       calc = new Calculator();
+   }
+ 
+   [Test]
+   public void Multiply_TwoNumbers_ReturnsProduct()
+   {
+       int result = calc.Multiply(4, 5);
+       Assert.AreEqual(20, result);
+   }
+}
+ 
+6. Parameterized Tests
+• Use [TestCase] to run the same test with different inputs.
+Example:
+[TestCase(2, 3, 5)]
+[TestCase(-1, 4, 3)]
+[TestCase(0, 0, 0)]
+public void Add_VariousInputs_ReturnsExpected(int a, int b, int expected)
+{
+   var calc = new Calculator();
+   int result = calc.Add(a, b);
+   Assert.AreEqual(expected, result);
+}
+ 
+7. Running Tests
+• Run all tests with:
+• dotnet test
+• Output shows passed/failed tests:
+• Passed!  - Failed: 0, Passed: 5, Skipped: 0
+ 
+8. Best Practices
+• Follow AAA pattern (Arrange, Act, Assert).
+• Use descriptive test names (MethodName_Condition_ExpectedResult).
+• Keep tests independent (don’t rely on other tests).
+• Group tests logically by class or feature.
+ 
+Summary
+• NUnit is a framework to automate testing in C#.
+• You write test methods with [Test], check results with Assert, and organize setup/teardown with lifecycle hooks.
+• Parameterized tests ([TestCase]) make it easy to test multiple inputs.
+• Run tests with dotnet test to see results.
+ 
+ 
+
+1. Create the Console Application
+Open a terminal and run:
+dotnet new console -n CalculatorApp
+cd CalculatorApp
+>code .
+This creates a console project.
+ 
+2. Implement the Calculator Class
+Inside Calculator.cs:
+public class Calculator
+{
+   public int Add(int a, int b) => a + b;
+   public int Subtract(int a, int b) => a - b;
+   public int Multiply(int a, int b) => a * b;
+   public double Divide(int a, int b)
+   {
+       if (b == 0) throw new DivideByZeroException("Cannot divide by zero");
+       return (double)a / b;
+   }
+}
+Update Program.cs to use it:
+class Program
+{
+   static void Main(string[] args)
+   {
+       var calc = new Calculator();
+       Console.WriteLine($"Add: {calc.Add(5, 3)}");
+       Console.WriteLine($"Subtract: {calc.Subtract(5, 3)}");
+       Console.WriteLine($"Multiply: {calc.Multiply(5, 3)}");
+       Console.WriteLine($"Divide: {calc.Divide(10, 2)}");
+   }
+}
+ 
+3. Add a NUnit Test Project
+From the solution root:
+dotnet new nunit -n CalculatorApp.Tests
+dotnet add CalculatorApp.Tests reference CalculatorApp
+This creates a test project and links it to your console app.
+ 
+4. Install NUnit Packages
+Inside the test project folder:
+dotnet add package NUnit
+dotnet add package NUnit3TestAdapter
+dotnet add package Microsoft.NET.Test.Sdk
+ 
+5. Write NUnit Tests (AAA Pattern)
+In CalculatorTests.cs:
+using NUnit.Framework;
+ 
+[TestFixture]
+public class CalculatorTests
+{
+   private Calculator calc;
+ 
+   [SetUp]
+   public void Setup()
+   {
+       calc = new Calculator();
+   }
+ 
+   [Test]
+   public void Add_TwoNumbers_ReturnsSum()
+   {
+       // Arrange
+       int a = 5, b = 3;
+ 
+       // Act
+       int result = calc.Add(a, b);
+ 
+       // Assert
+       Assert.AreEqual(8, result);
+   }
+ 
+   [Test]
+   public void Subtract_TwoNumbers_ReturnsDifference()
+   {
+       // Arrange
+       int a = 10, b = 4;
+ 
+       // Act
+       int result = calc.Subtract(a, b);
+ 
+       // Assert
+       Assert.AreEqual(6, result);
+   }
+ 
+   [Test]
+   public void Multiply_TwoNumbers_ReturnsProduct()
+   {
+       // Arrange
+       int a = 7, b = 6;
+ 
+       // Act
+       int result = calc.Multiply(a, b);
+ 
+       // Assert
+       Assert.AreEqual(42, result);
+   }
+ 
+   [Test]
+   public void Divide_ByZero_ThrowsException()
+   {
+       // Arrange
+       int a = 10, b = 0;
+ 
+       // Act & Assert
+       Assert.Throws<DivideByZeroException>(() => calc.Divide(a, b));
+   }
+ 
+   [Test]
+   public void Divide_ValidNumbers_ReturnsQuotient()
+   {
+       // Arrange
+       int a = 20, b = 4;
+ 
+       // Act
+       double result = calc.Divide(a, b);
+ 
+       // Assert
+       Assert.AreEqual(5, result);
+   }
+}
+ 
+6. Run the Tests
+From the solution root:
+dotnet test
+Expected output:
+Passed!  - Failed: 0, Passed: 5, Skipped: 0
+ 
+Key Points
+• Console App contains the Calculator logic.
+• NUnit Test Project is a separate project referencing the console app.
+• AAA Pattern makes tests clear and structured:
+o Arrange → set up inputs and objects.
+o Act → call the method.
+o Assert → check the result.
+ 
+8888888888888888888888888888888888888
+
+ 
+
+Scenario: Library Management System
+Problem
+We want to test a Library class that manages books:
+• Add a book increases the count.
+• Borrow a book decreases the count.
+• Borrowing a nonexistent book throws an exception.
+ 
+1. Create Console Application
+dotnet new console -n LibraryApp
+cd LibraryApp
+ 
+2. Implement the Library Class
+Create Library.cs:
+using System;
+using System.Collections.Generic;
+ 
+public class Library
+{
+   private readonly Dictionary<string, int> books = new Dictionary<string, int>();
+ 
+   public void AddBook(string title, int quantity)
+   {
+       if (books.ContainsKey(title))
+           books[title] += quantity;
+       else
+           books[title] = quantity;
+   }
+ 
+   public void BorrowBook(string title)
+   {
+       if (!books.ContainsKey(title) || books[title] == 0)
+           throw new InvalidOperationException("Book not available");
+ 
+       books[title]--;
+   }
+ 
+   public int GetBookCount(string title)
+   {
+       return books.ContainsKey(title) ? books[title] : 0;
+   }
+}
+Update Program.cs to demo:
+class Program
+{
+   static void Main(string[] args)
+   {
+       var library = new Library();
+       library.AddBook("C# Basics", 3);
+       library.BorrowBook("C# Basics");
+       Console.WriteLine($"Remaining copies: {library.GetBookCount("C# Basics")}");
+   }
+}
+ 
+3. Add NUnit Test Project
+From solution root:
+dotnet new nunit -n LibraryApp.Tests
+dotnet add LibraryApp.Tests reference LibraryApp
+Install packages:
+dotnet add LibraryApp.Tests package NUnit
+dotnet add LibraryApp.Tests package NUnit3TestAdapter
+dotnet add LibraryApp.Tests package Microsoft.NET.Test.Sdk
+ 
+4. Write NUnit Tests (AAA Pattern)
+Create LibraryTests.cs:
+using NUnit.Framework;
+using System;
+ 
+[TestFixture]
+public class LibraryTests
+{
+   private Library library;
+ 
+   [SetUp]
+   public void Setup()
+   {
+       library = new Library();
+       library.AddBook("C# Basics", 2);
+   }
+ 
+   [Test]
+   public void AddBook_NewBook_IncreasesCount()
+   {
+       // Arrange
+       string title = "ASP.NET Core";
+       int quantity = 3;
+ 
+       // Act
+       library.AddBook(title, quantity);
+ 
+       // Assert
+       Assert.AreEqual(3, library.GetBookCount(title));
+   }
+ 
+   [Test]
+   public void BorrowBook_ExistingBook_DecreasesCount()
+   {
+       // Arrange
+       string title = "C# Basics";
+ 
+       // Act
+       library.BorrowBook(title);
+ 
+       // Assert
+       Assert.AreEqual(1, library.GetBookCount(title));
+   }
+ 
+   [Test]
+   public void BorrowBook_NotAvailable_ThrowsException()
+   {
+       // Arrange
+       string title = "Java";
+ 
+       // Act & Assert
+       Assert.Throws<InvalidOperationException>(() => library.BorrowBook(title));
+   }
+}
+ 
+5. Run the Tests
+dotnet test
+Expected output:
+Passed!  - Failed: 0, Passed: 3, Skipped: 0
+ 
+Explanation
+• Arrange: Set up the library and books.
+• Act: Perform operations (add, borrow).
+• Assert: Verify results with Assert.AreEqual or Assert.Throws.
+• [SetUp] ensures a fresh library before each test.
+• Tests cover positive cases (adding/borrowing) and negative cases (borrowing unavailable book).
+ 
+Case Study 2: Bank Account System
+Problem
+We want to test a BankAccount class:
+• Deposit increases balance.
+• Withdraw decreases balance.
+• Withdraw more than balance throws exception.
+Implementation
+public class BankAccount
+{
+   public decimal Balance { get; private set; }
+ 
+   public BankAccount(decimal initialBalance)
+   {
+       Balance = initialBalance;
+   }
+ 
+   public void Deposit(decimal amount) => Balance += amount;
+ 
+   public void Withdraw(decimal amount)
+   {
+       if (amount > Balance)
+           throw new InvalidOperationException("Insufficient funds");
+       Balance -= amount;
+   }
+}
+NUnit Tests
+[TestFixture]
+public class BankAccountTests
+{
+   private BankAccount account;
+ 
+   [SetUp]
+   public void Setup()
+   {
+       account = new BankAccount(100);
+   }
+ 
+   [Test]
+   public void Deposit_ValidAmount_IncreasesBalance()
+   {
+       // Act
+       account.Deposit(50);
+ 
+       // Assert
+       Assert.AreEqual(150, account.Balance);
+   }
+ 
+   [Test]
+   public void Withdraw_ValidAmount_DecreasesBalance()
+   {
+       // Act
+       account.Withdraw(40);
+ 
+       // Assert
+       Assert.AreEqual(60, account.Balance);
+   }
+ 
+   [Test]
+   public void Withdraw_InsufficientFunds_ThrowsException()
+   {
+       // Act & Assert
+       Assert.Throws<InvalidOperationException>(() => account.Withdraw(200));
+   }
+}
+ 
+Key Takeaways
+• NUnit tests are written in a separate project referencing your console app.
+• Use [TestFixture] for test classes, [Test] for test methods.
+• Follow AAA pattern for clarity.
+• Cover both valid scenarios and error scenarios.
+ 
+ 
+
+1. Origins and Philosophy
+• NUnit
+o Inspired by JUnit (Java).
+o Attributeheavy, explicit configuration.
+o Popular in legacy and enterprise projects.
+• xUnit
+o Created by the original author of NUnit.
+o Convention over configuration, lightweight.
+o Designed for modern .NET Core projects.
+ 
+2. Syntax and Attributes
+Feature
+
+NUnit
+
+xUnit
+
+Test Class
+
+[TestFixture]
+
+No attribute needed
+
+Test Method
+
+[Test]
+
+[Fact]
+
+Parameterized Tests
+
+[TestCase]
+
+[Theory] + [InlineData]
+
+Setup/Teardown
+
+[SetUp], [TearDown]
+
+Constructor injection, IDisposable
+
+Grouping
+
+[Category]
+
+[Trait]
+
+ 
+3. Assertions
+• NUnit: Builtin assertion library (Assert.AreEqual, Assert.IsTrue, Assert.Throws).
+• xUnit: Minimal builtin assertions (Assert.Equal, Assert.True, Assert.Throws). Often extended with libraries like FluentAssertions or Shouldly.
+ 
+4. Test Lifecycle
+• NUnit
+o [OneTimeSetUp] → runs once before all tests.
+o [SetUp] → runs before each test.
+o [TearDown] → runs after each test.
+o [OneTimeTearDown] → runs once after all tests.
+• xUnit
+o No lifecycle attributes.
+o Uses constructor injection for setup.
+o Implements IDisposable for teardown.
+ 
+5. Example: Calculator Test
+NUnit
+[TestFixture]
+public class CalculatorTests
+{
+   private Calculator calc;
+ 
+   [SetUp]
+   public void Setup()
+   {
+       calc = new Calculator();
+   }
+ 
+   [Test]
+   public void Add_TwoNumbers_ReturnsSum()
+   {
+       int result = calc.Add(2, 3);
+       Assert.AreEqual(5, result);
+   }
+ 
+   [TestCase(2, 3, 5)]
+   [TestCase(10, 5, 15)]
+   public void Add_VariousInputs_ReturnsExpected(int a, int b, int expected)
+   {
+       Assert.AreEqual(expected, calc.Add(a, b));
+   }
+}
+xUnit
+public class CalculatorTests
+{
+   private readonly Calculator calc = new Calculator();
+ 
+   [Fact]
+   public void Add_TwoNumbers_ReturnsSum()
+   {
+       int result = calc.Add(2, 3);
+       Assert.Equal(5, result);
+   }
+ 
+   [Theory]
+   [InlineData(2, 3, 5)]
+   [InlineData(10, 5, 15)]
+   public void Add_VariousInputs_ReturnsExpected(int a, int b, int expected)
+   {
+       Assert.Equal(expected, calc.Add(a, b));
+   }
+}
+ 
+6. Integration and Ecosystem
+• NUnit
+o Strong support in CI/CD pipelines (Jenkins, Azure DevOps).
+o Rich ecosystem but older, heavier.
+• xUnit
+o Default choice for .NET Core templates (dotnet new xunit).
+o Lightweight, parallel test execution by default.
+o Strong community adoption for modern projects.
+ 
+Key Takeaways
+• NUnit: Attributedriven, explicit lifecycle, great for legacy/enterprise projects.
+• xUnit: Conventiondriven, modern, lightweight, better suited for .NET Core and cloudnative apps.
+• Both frameworks achieve the same goal — reliable unit testing — but differ in style and philosophy.
+ 
+ 
